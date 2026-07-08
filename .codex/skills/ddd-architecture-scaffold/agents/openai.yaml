@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD Architecture Scaffold"
+  short_description: "DDD scaffolding patterns for backend projects"
+  default_prompt: "Use $ddd-architecture-scaffold to scaffold a clean DDD backend foundation."
